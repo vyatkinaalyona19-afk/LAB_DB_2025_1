@@ -372,7 +372,7 @@ ORDER BY w.date ASC;
 
 ## Логическая модель в виде Диаграммы классов
 
-<img width="2368" height="5681" alt="deepseek_mermaid_20251013_7782fe" src="https://github.com/user-attachments/assets/434a6eee-c759-45c3-8b11-25cdfbda96a4" />
+<img width="700" height="1386" alt="deepseek_mermaid_20251013_7782fe" src="https://github.com/user-attachments/assets/e342f155-88fd-47f0-a23d-6e222cb3159c" />
 
 ## Физическая модель БД
 
