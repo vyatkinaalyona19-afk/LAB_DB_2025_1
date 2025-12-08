@@ -381,7 +381,7 @@ ORDER BY w.date ASC;
 
 # Лабораторная работа 2
 ## Цель: Практическое развертывание базы данных и работа с SQL.
-* Задачи : *
+*Задачи :*
 - 1)Преобразование ER-диаграммы в логическую модель
 - 2)Проектирование физической модели
 - 3)Создание DDL-запросов для PostgreSQL
@@ -418,6 +418,66 @@ ORDER BY w.date ASC;
 ## 6. Выходные документы. 2-й документ: Статистика по группам мышц.
 <img width="697" height="363" alt="image" src="https://github.com/user-attachments/assets/ac58735f-1246-471e-9636-2af31ade1541" />
 <img width="630" height="223" alt="image" src="https://github.com/user-attachments/assets/c7a0edad-9f94-49cc-8031-3de1fba282c5" />
+
+# Лабораторная работа 3
+## Цель: Освоение механизмов абстракции данных и программных модулей.
+*Задачи :*
+- Создание представлений для выходных документов
+- Разработка хранимых процедур с параметрами
+- Оптимизация запросов через представления
+
+## 1. Создание представлений. "Отчет по тренировкам пользователей".
+<img width="855" height="539" alt="image" src="https://github.com/user-attachments/assets/316e7650-4a1b-4d01-8cc5-7b485aa0601a" />
+<img width="1161" height="313" alt="image" src="https://github.com/user-attachments/assets/814a8934-7c57-451a-b022-ddabc94fd88e" />
+
+## 2. Представление "Прогресс по упражнениям".
+<img width="740" height="761" alt="image" src="https://github.com/user-attachments/assets/1631598e-112f-4750-a033-0e4c73360d65" />
+<img width="1277" height="333" alt="image" src="https://github.com/user-attachments/assets/867612b6-85f1-4e7f-b597-14f5c39475d2" />
+
+## 3. Представление "Статистика по группам мышц".
+<img width="767" height="488" alt="image" src="https://github.com/user-attachments/assets/c57b86e7-57b6-4b71-b110-7a1de18fc198" />
+<img width="1143" height="276" alt="image" src="https://github.com/user-attachments/assets/7eadd760-fc02-4a36-9ea9-d64b93f57ac1" />
+
+## 4. Создание хранимых процедур.
+*1. Процедура добавления новой тренировки*
+<img width="855" height="508" alt="image" src="https://github.com/user-attachments/assets/4d84a815-c32e-43a0-b257-2407e31eed86" />
+<img width="392" height="126" alt="image" src="https://github.com/user-attachments/assets/ae9e2ea7-98b5-4cab-a02a-a90dd6332d50" />
+
+*2. Процедура получения статистики за период*
+<img width="789" height="756" alt="image" src="https://github.com/user-attachments/assets/d3878065-96ba-4db2-b2cc-f3e48078efa2" />
+<img width="470" height="178" alt="image" src="https://github.com/user-attachments/assets/c9ee58c0-3ccb-413e-9d64-2266d94efd1e" />
+
+*3. Процедура анализа прогресса пользователя*
+<img width="788" height="761" alt="image" src="https://github.com/user-attachments/assets/785cc5e4-041e-46c0-908c-77001f68f258" />
+<img width="827" height="662" alt="image" src="https://github.com/user-attachments/assets/45e8b90e-1186-4857-aea2-93f74a80f51b" />
+<img width="568" height="296" alt="image" src="https://github.com/user-attachments/assets/baaaef30-e890-4d16-b310-1aeff38b1691" />
+
+## 5. Оптимизация через представления.
+
+<img width="866" height="524" alt="image" src="https://github.com/user-attachments/assets/85264daa-fc57-49f6-b11c-43611323a9d9" />
+
+*Проверка созданных объектов*
+<img width="819" height="342" alt="image" src="https://github.com/user-attachments/assets/62ca3e91-8533-4f88-ab91-8a9d9b0945ab" />
+<img width="1128" height="290" alt="image" src="https://github.com/user-attachments/assets/f83eeac1-bddb-4e71-86ca-ba5bf507b4a1" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
