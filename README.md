@@ -391,3 +391,10 @@ ORDER BY w.date ASC;
 -  b.Отдаете в ваш чат Deepseek с запросом на проверку
 -  c.Добавляете результат в отчет
 - 6)Выполнение содержательных SELECT-запросов с JOIN 2-3 таблиц (Выходные документы по заданию, их два!)
+
+## 1. Заполнила 4 таблицы (User, Exercise, Workout, Completed_Exercise)
+![5228955016406700128](https://github.com/user-attachments/assets/ad33fe7d-7bef-4eb0-8157-a212ea1db851)
+![5228955016406700130](https://github.com/user-attachments/assets/0b6974a3-9eac-4e44-a5d1-e7b88777598e)
+![5228955016406700129](https://github.com/user-attachments/assets/0bdbc3b6-191c-4540-827b-6a92e435fe1e)
+![5228955016406700131](https://github.com/user-attachments/assets/c4636a21-8d6a-410a-af56-46dd50ac8882)
+
