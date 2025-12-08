@@ -398,3 +398,34 @@ ORDER BY w.date ASC;
 ![5228955016406700129](https://github.com/user-attachments/assets/0bdbc3b6-191c-4540-827b-6a92e435fe1e)
 ![5228955016406700131](https://github.com/user-attachments/assets/c4636a21-8d6a-410a-af56-46dd50ac8882)
 
+## 2. 1-й запрос. Все тренировки пользователей с деталями.
+<img width="1045" height="742" alt="image" src="https://github.com/user-attachments/assets/f4eb9e89-a236-48f7-b8d0-ee8f79484930" />
+
+## 3. 2-й запрос. Упражнения, выполненные в каждой тренировке.
+<img width="773" height="526" alt="image" src="https://github.com/user-attachments/assets/4a3fcda9-298d-400a-82e8-4c14ef64f957" />
+<img width="1407" height="357" alt="image" src="https://github.com/user-attachments/assets/b884523b-f5ee-4e58-8e14-1c122bc6e19b" />
+
+## 4. 3-й запрос. Статистика по пользователям.
+<img width="911" height="452" alt="image" src="https://github.com/user-attachments/assets/0c5b1a2f-be39-4485-bcfd-100b2b413d1e" />
+<img width="1494" height="256" alt="image" src="https://github.com/user-attachments/assets/2b857be8-afed-42cd-8fe5-dbfcb407cf87" />
+
+## 5. Выходные документы. 1-й документ (по заданию): Прогресс по рабочему весу в определенном упражнении за последний месяц, отсортированный по дате.
+*Прогресс рабочего веса в упражнении "Приседания со штангой" за последний месяц*
+<img width="706" height="452" alt="image" src="https://github.com/user-attachments/assets/c3a067d3-c290-47d5-a9c9-66ddeae10052" />
+<img width="1012" height="200" alt="image" src="https://github.com/user-attachments/assets/c748192e-f7be-46aa-ab47-996b05f5f9c6" />
+
+
+## 6. Выходные документы. 2-й документ: Статистика по группам мышц.
+<img width="697" height="363" alt="image" src="https://github.com/user-attachments/assets/ac58735f-1246-471e-9636-2af31ade1541" />
+<img width="630" height="223" alt="image" src="https://github.com/user-attachments/assets/c7a0edad-9f94-49cc-8031-3de1fba282c5" />
+
+
+
+
+
+
+
+
+
+
+
